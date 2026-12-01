@@ -1,11 +1,17 @@
+
 package com.krakedev.herencia;
 
 public class Hijo extends Padre {
 
     private int juguetes;
 
-    public Hijo(String virtud, String defectos, int juguetes) {
+    public Hijo(int virtud, int defectos, int juguetes) {
         super(virtud, defectos);
+        this.juguetes = juguetes;
+    }
+
+    public Hijo(int virtud, int defectos, int juguetes, String nombre) {
+        super(virtud, defectos, nombre);
         this.juguetes = juguetes;
     }
 
@@ -18,8 +24,14 @@ public class Hijo extends Padre {
     }
 
     @Override
+    public void ahorrar(double monto) {
+        super.ahorrar(monto * 0.50);
+    }
+
+    @Override
     public String toString() {
         return super.toString()
-                + ", juguetes: " + juguetes;
+                + ", Juguetes: " + juguetes;
     }
+
 }

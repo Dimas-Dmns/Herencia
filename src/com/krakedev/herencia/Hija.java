@@ -1,20 +1,22 @@
+
 package com.krakedev.herencia;
 
 public class Hija extends Padre {
 
-	public void escucharBadBunny() {
-		System.out.println("Escuchando esta musica");
-	}
+    public Hija() {
+        super();
+    }
 
-	@Override
-	public String toString() {
-		return "Hija [toString()=" + super.toString() + ", getDefectos()=" + getDefectos() + ", getVirtud()="
-				+ getVirtud() + ", getClass()=" + getClass() + ", hashCode()=" + hashCode() + "]";
-	}
-	
-	
-	public Hija(int virtud, int defectos) {
-		super(virtud,defectos);
-		
-	}
+    public Hija(int virtud, int defectos) {
+        super(virtud, defectos);
+    }
+
+    public Hija(int virtud, int defectos, String nombre) {
+        super(virtud, defectos, nombre);
+    }
+
+    public void escucharBadBunny() {
+        System.out.println("Escuchando Bad Bunny");
+    }
+
 }
